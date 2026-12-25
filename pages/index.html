@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cloudflare Free Plan Audit</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            margin: 0;
+            padding: 30px;
+        }
+        header {
+            text-align: center;
+            padding: 35px 10px;
+        }
+        h1 { color: #f6821f; }
+        .subtitle { color: #94a3b8; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 24px;
+        }
+        .card h2 { color: #f6821f; }
+        .metric {
+            font-size: 30px;
+            font-weight: bold;
+        }
+        .success { color: #4ade80; }
+        .pending { color: #fbbf24; }
+        a { color: #60a5fa; }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cloudflare Free Plan Audit</h1>
+        <p class="subtitle">
+            Infrastructure, Security and Serverless Computing
+        </p>
+    </header>
+
+    <main class="grid">
+        <section class="card">
+            <h2>DNS</h2>
+            <p class="metric">200</p>
+            <p>Records per new Free zone</p>
+            <p class="success">Resolver tests passed</p>
+        </section>
+
+        <section class="card">
+            <h2>Workers</h2>
+            <p class="metric">100,000</p>
+            <p>Requests per day</p>
+            <p>10 ms CPU time per invocation</p>
+            <p class="success">API deployment passed</p>
+            <a href="https://cloudflare-free-plan-audit.akhilbuddhi22.workers.dev/health">
+                Test Health API
+            </a>
+        </section>
+
+        <section class="card">
+            <h2>Pages</h2>
+            <p class="metric">500</p>
+            <p>Builds per month</p>
+            <p>20,000 files per site</p>
+        </section>
+
+        <section class="card">
+            <h2>Tunnels</h2>
+            <p class="metric">1,000</p>
+            <p>Tunnels per account</p>
+            <p class="pending">Live test pending</p>
+        </section>
+
+        <section class="card">
+            <h2>Zero Trust</h2>
+            <p class="metric">50</p>
+            <p>Free user seats</p>
+            <p class="pending">Audit pending</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Developed by Akhil | Cloudflare Free Plan Audit</p>
+        <p>Audit date: December 25, 2026</p>
+        <p>Published quotas are not load-tested limits.</p>
+        <a href="https://developers.cloudflare.com/">
+            Official Cloudflare Documentation
+        </a>
+    </footer>
+</body>
+</html>
